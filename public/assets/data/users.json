@@ -1,0 +1,170 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Mohamed Galal Saleh",
+      "title": "Backend-Focused Software Engineer",
+      "image": "assets/images/mohamed.jpg",
+      "contact": {
+        "phone": "+20 10204848150",
+        "email": "ma7mdgalal@gmail.com",
+        "github": "https://github.com/Ma7mdgalal",
+        "linkedin": "https://linkedin.com/in/mhmd-galal/"
+      },
+      "about": "Computer Science undergraduate focused on Backend Engineering and distributed systems. Experienced in building scalable microservices and RESTful APIs using .NET 8 and ASP.NET Core with strong emphasis on Clean Architecture and performance optimization.",
+      "skills": {
+        "backend": [".NET 8", "ASP.NET Core Web API", "Microservices Architecture", "Ocelot API Gateway", "EF Core", "LINQ"],
+        "architecture": ["Clean Architecture", "Repository Pattern", "Dependency Injection", "SOLID Principles", "Design Patterns", "Unit of Work"],
+        "security": ["JWT Authentication", "Authorization", "Middleware Pipeline", "Rate Limiting", "Global Error Handling"],
+        "databases": ["SQL Server", "MySQL", "MongoDB"],
+        "frontend": ["React.js", "JavaScript", "Tailwind CSS", "Bootstrap", "Redux Basics"],
+        "tools": ["Docker", "Serilog", "Git/GitHub", "Postman", "Swagger", "Polly"]
+      },
+      "projects": [
+        {
+          "name": "E-Commerce Microservices Platform",
+          "description": "Built a scalable microservices system using .NET 8 with API Gateway (Ocelot), resilience using Polly, and logging with Serilog."
+        },
+        {
+          "name": "ASP.NET Core Web API",
+          "description": "Developed RESTful API using Clean Architecture with JWT authentication and optimized data handling."
+        },
+        {
+          "name": "Games Catalog MVC Application",
+          "description": "CRUD system using EF Core with layered architecture and secure image upload."
+        }
+      ],
+      "experience": [
+        {
+          "title": "Frontend Development Intern",
+          "company": "DEBI",
+          "description": "Worked with React and integrated frontend with backend services."
+        }
+      ],
+      "education": {
+        "degree": "Bachelor of Computer Science and Information Systems",
+        "university": "Tanta University",
+        "expectedGraduation": "2027"
+      },
+      "languages": ["Arabic (Native)", "English (Good)"],
+      "cvUrl": "assets/cv/mohamed.pdf"
+    },
+    {
+      "id": 2,
+      "name": "Karem Osama",
+      "title": "Graphic Designer & CS Student",
+      "image": "assets/images/karem.jpg",
+      "contact": {
+        "phone": "01273966211",
+        "email": "bdk290235@gmail.com",
+        "linkedin": "https://linkedin.com/in/karem-badr-68bbbb320",
+        "location": "Tanta, Egypt"
+      },
+      "about": "Computer Science student combining technical engineering with creative graphic design. Certified in AI and experienced in building intelligent systems and visual identities.",
+      "skills": {
+        "design": ["Adobe Photoshop", "Adobe Illustrator", "Canva", "Brand Identity Design", "Logo Creation"],
+        "technical": ["Python (OpenCV)", "Machine Learning", "Computer Vision", "Object Detection (YOLO)", "System Analysis"]
+      },
+      "projects": [
+        {
+          "name": "Emotion Detection System",
+          "description": "Real-time facial emotion recognition system using Python and Computer Vision."
+        },
+        {
+          "name": "Supermarket Management System",
+          "description": "Retail system handling inventory, sales, and return operations."
+        }
+      ],
+      "certifications": [
+        {
+          "name": "HCIA-AI V4.0",
+          "provider": "Huawei ICT Academy",
+          "date": "Dec 2025"
+        },
+        {
+          "name": "AI Specialization (ETA Track)",
+          "provider": "NTI",
+          "date": "Nov - Dec 2025"
+        }
+      ],
+      "education": {
+        "degree": "B.Sc. in Computer Science",
+        "university": "Tanta University",
+        "grade": "Very Good",
+        "years": "2023 - 2027"
+      },
+      "languages": ["Arabic (Native)", "English (Good)"],
+      "cvUrl": "assets/cv/karem.pdf"
+    },
+    {
+      "id": 3,
+      "name": "Fouad Makarem Adly Elnagar",
+      "title": "Data Analysis & Information Systems Student",
+      "image": "assets/images/fouad.jpg",
+      "contact": {
+        "phone": "+1234567890",
+        "email": "fouad.adly@example.com",
+        "linkedin": "https://www.linkedin.com/in/fouadelnagar"
+      },
+      "about": "Motivated Information Systems student eager to leverage growing expertise in Data Analysis. Hands-on experience includes collecting and organizing data, performing exploratory analyses, and creating insightful reports and dashboards. Keen to expand skills further and contribute effectively in a data-driven environment.",
+      "skills": {
+        "hard skills": ["SQL", "Data Visualization", "Excel", "Power BI", "Data Cleaning and Organizing"],
+        "soft skills": ["Analytical Thinking", "Problem Solving", "Team Collaboration", "Communication"]
+      },
+      "projects": [
+        {
+          "name": "Business Intelligence Dashboard",
+          "description": "Successfully built a Power BI dashboard that improved reporting efficiency by 30% by visualizing key business metrics and trends."
+        },
+        {
+          "name": "Insightful Data Analysis",
+          "description": "Identified key trends in dataset analysis that led to strategic decision-making for the organization."
+        }
+      ],
+      "experience": [
+        {
+          "title": "Data Analysis Intern",
+          "company": "Tech Company",
+          "description": "Collected and organized raw data for analysis, performed Exploratory Data Analysis (EDA) to recognize trends and patterns, and built basic dashboards using Power BI to visualize key insights."
+        }
+      ],
+      "education": {
+        "degree": "Bachelor of Science in Information Systems",
+        "university": "University of Technology",
+        "years": "09/2021 - Present"
+      },
+      "languages": ["English (Native)", "Arabic (Proficient)"],
+      "cvUrl": "assets/cv/fouad.pdf"
+    },
+    {
+      "id": 4,
+      "name": "Mostafa Tarek Amer Mohamed Diab",
+      "title": "Information Systems Student & Data Analyst",
+      "image": "assets/images/mostafa.jpg",
+      "contact": {
+        "phone": "+20 01005036779",
+        "email": "deshadeyab31@gmail.com",
+        "location": "Tanta, Egypt"
+      },
+      "about": "Third-year Information Systems student at Tanta University, deeply passionate about data analysis and developing efficient solutions. Strives to apply skills in programming and machine learning to create impactful systems, with a commitment to understanding business needs and harnessing technology effectively.",
+      "skills": {
+        "hard skills": ["C++", "Python", "SQL"],
+        "soft skills": ["Analytical Thinking", "Problem-solving", "Team Collaboration"]
+      },
+      "projects": [
+        {
+          "name": "Product Price Prediction System",
+          "description": "Developed a Product Price Prediction System using Python and Scikit-learn. Analyzed historical data to forecast future prices, aiding businesses in making informed decisions. Implemented Linear Regression and Data Preprocessing techniques to enhance accuracy."
+        }
+      ],
+      "education": {
+        "degree": "Bachelor's in Information Systems",
+        "university": "Tanta University",
+        "years": "09/2021 - 06/2024",
+        "location": "Tanta, Egypt"
+      },
+      "languages": ["Arabic (Native)", "English (Proficient)"],
+      "cvUrl": "assets/cv/mostafa.pdf"
+    }
+  ]
+}

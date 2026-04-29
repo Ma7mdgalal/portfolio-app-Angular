@@ -1,0 +1,68 @@
+<section class="hero">
+  <div class="hero-content">
+    <div class="hero-badge">&#9670; Tanta University &bull; CS &amp; Information Systems</div>
+    <h1 class="hero-title">Meet Our <span class="gradient-text">Team</span></h1>
+    <p class="hero-subtitle">
+      Four passionate students specializing in Backend Engineering, Data Analysis, Graphic Design, and Machine Learning.
+    </p>
+    <div class="search-bar" role="search">
+      <svg class="search-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      <input
+        type="search"
+        placeholder="Search by name, skill, or title..."
+        [(ngModel)]="searchQuery"
+        (ngModelChange)="onSearch()"
+        class="search-input"
+        aria-label="Search team members"
+      />
+      <button *ngIf="searchQuery" class="clear-btn" (click)="clearSearch()" aria-label="Clear search">
+        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+  </div>
+</section>
+
+<section class="members-section" aria-label="Team members">
+  <div class="container">
+
+    <div class="section-header" *ngIf="!loading">
+      <p class="results-count">
+        <ng-container *ngIf="searchQuery; else noSearch">
+          Found <strong>{{ filtered.length }}</strong> result{{ filtered.length !== 1 ? 's' : '' }} for "<em>{{ searchQuery }}</em>"
+        </ng-container>
+        <ng-template #noSearch>
+          Showing all <strong>{{ users.length }}</strong> team members
+        </ng-template>
+      </p>
+    </div>
+
+    <!-- Loading skeleton -->
+    <div class="members-grid" *ngIf="loading" aria-label="Loading...">
+      <div class="skeleton-card" *ngFor="let i of [1,2,3,4]" aria-hidden="true">
+        <div class="skel skel-avatar"></div>
+        <div class="skel skel-line w-60"></div>
+        <div class="skel skel-line w-40"></div>
+        <div class="skel skel-line w-80"></div>
+        <div class="skel skel-line w-80"></div>
+        <div class="skel skel-btn"></div>
+      </div>
+    </div>
+
+    <!-- Members grid -->
+    <div class="members-grid fade-in" *ngIf="!loading && filtered.length > 0">
+      <app-user-card
+        *ngFor="let user of filtered; trackBy: trackById"
+        [user]="user">
+      </app-user-card>
+    </div>
+
+    <!-- Empty state -->
+    <div class="empty-state fade-in" *ngIf="!loading && filtered.length === 0">
+      <div class="empty-icon">🔍</div>
+      <h3>No members found</h3>
+      <p>No results for "<em>{{ searchQuery }}</em>". Try a different keyword.</p>
+      <button class="btn-reset" (click)="clearSearch()">Clear search</button>
+    </div>
+
+  </div>
+</section>

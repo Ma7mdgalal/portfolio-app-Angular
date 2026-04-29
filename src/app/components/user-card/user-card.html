@@ -1,0 +1,35 @@
+<div class="card" [attr.aria-label]="'Profile card for ' + user.name">
+  <div class="card-glow"></div>
+
+  <div class="card-header">
+    <div class="avatar-wrapper">
+      <img
+        [src]="user.image"
+        [alt]="user.name"
+        class="avatar"
+        loading="lazy"
+        (error)="onImgError($event)">
+      <div class="avatar-initials">{{ getInitials() }}</div>
+      <div class="avatar-ring"></div>
+    </div>
+    <div class="badge">{{ getSkillCount() }} skills</div>
+  </div>
+
+  <div class="card-body">
+    <h3 class="card-name">{{ user.name }}</h3>
+    <p class="card-title">{{ user.title }}</p>
+    <p class="card-about">{{ user.about | slice:0:100 }}{{ user.about.length > 100 ? '…' : '' }}</p>
+    <div class="card-tags">
+      <span class="tag" *ngFor="let skill of (user.skills | keyvalue | slice:0:3)">
+        {{ skill.key | titlecase }}
+      </span>
+    </div>
+  </div>
+
+  <div class="card-footer">
+    <a [routerLink]="['/profile', user.id]" class="btn-view" [attr.aria-label]="'View profile of ' + user.name">
+      View Profile
+      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+    </a>
+  </div>
+</div>
